@@ -1,0 +1,70 @@
+.saby-shell {
+  display:grid;
+  grid-template: "left bar bar services" 78px "left content nav services" 1fr / 200px 1fr 368px 52px;
+  height:100%;
+  background:var(--background-unaccented_background-color);
+  font-family:var(--font-font-family-default);
+}
+.sb-content {grid-area:content; margin:0 4px 0 7px}
+.saby-shell .sidebar {grid-area:left}
+/* Тёмный вариант по рабочему фрейму, в поставке accordion только светлая тема. */
+.saby-shell :is(.sidebar,.accordion) {
+  --acc-bg:#2c3e50;
+  --acc-item-active:#273748;
+  --acc-item-hover:#273748;
+  --acc-fg:#e9edf0;
+  --acc-fg-active:white;
+  --acc-marker:#0c94ff;
+  --acc-logo:var(--acc-fg);
+  --acc-bird-bg:var(--acc-item-active);
+}
+.saby-shell .sidebar__bird {color:var(--acc-marker)}
+.saby-shell .sidebar__header {height:78px; box-sizing:border-box}
+.saby-shell .sidebar__top {margin:6px 0 0 12px}
+.saby-shell .sidebar__scheme {letter-spacing:1.25px}
+.sb-more {margin:0 21.5px 0 auto; border-radius:50%; width:4px; height:4px; background:#627d95; box-shadow:7px 0 #627d95,-7px 0 #627d95}
+.saby-shell .accordion {gap:2px}
+.saby-shell .accordion__item {height:40px; padding-right:20px}
+.saby-shell .accordion__icon {color:#9bb0c4}
+.sb-avatar {width:26px;height:26px;border-radius:50%}
+.sb-counts,.sb-chevron {position:relative;display:flex;gap:7px;color:#99b2c9;font-size:14px}
+.sb-counts span:not(:last-child) {color:#ff9157}
+.sb-chevron {font:16px cbuc-icons;color:#627d95; margin-right:-4px}
+.sb-nav {grid-area:nav;padding:5px 4px 0 0;align-self:start}
+.sb-toolbar {grid-area:bar;padding:9px 12px}
+.sb-toolbar .btn {width:40px;height:26px;min-width:0;padding:0;box-shadow:none;background:var(--extra-brand_color);color:white}
+.sb-services {
+  grid-area:services;display:flex;flex-direction:column;align-items:center;
+  gap:16px;padding:7px 0 6px;
+}
+.sb-services > span {
+  display:grid;place-items:center;box-sizing:border-box;
+  width:32px;height:32px;border-radius:50%;font:16px cbuc-icons;color:var(--icon-icon-color);
+}
+.sb-services .sb-user {position:relative;font:600 14px Inter;color:var(--text-label_text-color);margin-bottom:-9px}
+.sb-user::after {content:"";position:absolute;left:4px;bottom:9px;width:4px;height:4px;border:1px solid white;border-radius:50%;background:#ff7540}
+.sb-services .sb-settings {font:20px Accordion-Font;margin-bottom:-10px;color:#656c87}
+.sb-services .sb-sort {font:20px cbuc-icons;color:#656c87}
+.sb-services .sb-note {margin-top:auto}
+.sb-services .sb-note ~ span,.sb-services .sb-note {background:#ededed}
+.sb-note::before {content:"";width:10px;height:10px;border:1px solid; clip-path:polygon(0 0,100% 0,100% 70%,70% 100%,0 100%)}
+.sb-services .sb-date {font:14px/14px Inter;align-content:center;color:black}
+.sb-date small {font:10px/10px Inter}
+.sb-services .sb-note ~ .sb-help {color:#594ab5;background:#eeebff;border:1px solid #d6cbff;font:600 20px/1 Inter}
+
+.saby-shell .sidebar__bottom {padding-top:6px}
+.saby-shell .sidebar__scheme {font-size:10px}
+.sb-day {font:16px/18px Inter;border-top:1px solid;width:18px;text-align:center}
+.sb-services .sb-chat {display:grid}
+.sb-services .sb-chat::before {content:"";width:14px;height:10px;border:1px solid;border-radius:50%}
+.sb-chat {position:relative}
+.sb-chat::after {content:"";position:absolute;left:10px;top:20px;width:3px;height:2px;background:#ededed;border-left:1px solid;border-bottom:1px solid;transform:skew(-35deg,-20deg)}
+.sb-services .sb-call {font:18px Accordion-Font}
+.saby-shell .accordion__icon svg {fill:none}
+.sb-nav .ml__count {color:var(--text-label_text-color);margin-right:3px}
+.sb-note {position:relative}
+.sb-note::after {content:"";position:absolute;left:17px;top:17px;width:4px;height:4px;border-left:1px solid;border-top:1px solid}
+.saby-shell .accordion__title {letter-spacing:-.17px}
+.sb-nav .ml__caption {letter-spacing:-.1px}
+.sb-nav .ml__arrow {margin-left:0}
+.sb-services .sb-settings svg {fill:none;stroke:currentColor}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Грейды · Saby</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/tokens.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/fonts/fonts.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/demo-frame/demo-frame.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/button/button.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/accordion/accordion.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/master-list/master-list.css">
+<link rel="stylesheet" href="vendor/SabyDemoKit/0.1.1/themes/default.css">
+<link rel="stylesheet" href="layout.css">
+<link rel="stylesheet" href="shell/saby.css?v=0.5.1">
+<link rel="stylesheet" href="registry.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/input/input.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/chips/chips.css">
+<link rel="stylesheet" href="prototype.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/switch/switch.css">
+<link rel="stylesheet" href="service.css">
+</head>
+<body>
+<main id="stage" aria-label="Грейды"></main>
+<output id="errors" hidden></output>
+<script src="https://cdn.jsdelivr.net/gh/MarieSmi/ui-kit@1.22.0/components/demo-frame/demo-frame.js"></script>
+<script src="shell/saby.js?v=0.5"></script>
+<script src="grades-shell.js"></script>
+<template id="grades">
+  <div class="priority" aria-label="Приоритет доступа">
+    Высокий
+    <svg width="16" height="736" viewBox="0 0 16 736" aria-hidden="true">
+      <path d="M8 1V735M1.5 728.5 8 735l6.5-6.5" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    Низкий
+  </div>
+  <div class="grade-list">
+    <section class="grade-card grade-top">
+      <h2>Грейд высшего уровня</h2>
+      <button type="button" class="btn btn--same btn--style-info btn--size-xl">Настроить грейд</button>
+      <p>Наивысший приоритет доступа:<br>участники обладают максимальными правами</p>
+    </section>
+    <section class="grade-empty">
+      <img src="grade-image.png" alt="" width="200" height="200">
+      <h2>Создавайте грейды</h2>
+      <p>Добавьте новый уровень доступа, и выберите участников,<br>которые будут в него входить</p>
+      <button type="button" class="btn btn--filled btn--style-brand btn--size-xl">
+        <span class="btn__icon" aria-hidden="true">&#xe95d;</span>Создать грейд
+      </button>
+    </section>
+    <section class="grade-card grade-none">
+      <h2>Без грейда</h2>
+      <svg class="grade-lock" width="24" height="24" viewBox="0 0 24 24" aria-label="Закрыто" role="img">
+        <path d="M7.25 11V7a4.75 4.75 0 0 1 9.5 0v4" stroke="currentColor" stroke-width="1.5" fill="none"/>
+        <path fill="currentColor" fill-rule="evenodd" d="M7 10h10q2 0 2 2v8q0 2-2 2H7q-2 0-2-2v-8q0-2 2-2M11.3 17v2h1.4v-2a1.6 1.6 0 1 0-1.4 0"/>
+      </svg>
+      <div class="grade-members">
+        <div class="grade-avatars" aria-hidden="true"></div>
+        <span class="grade-names"></span>
+      </div>
+    </section>
+  </div>
+</template>
+<script src="registry.js"></script>
+<script src="frame.js"></script>
+<script src="vendor/SabyDemoKit/0.1.1/components/kit.js"></script>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
+

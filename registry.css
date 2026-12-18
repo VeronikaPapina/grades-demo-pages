@@ -1,0 +1,103 @@
+.registry {
+  display:grid;
+  grid-template-columns:64.49px minmax(0,1fr);
+  font-weight:var(--font-font-weight-regular);
+  color:var(--text-label_text-color);
+}
+.priority {
+  padding-top:14px;
+  text-align:center;
+  font-size:var(--font-font-size-font-size_xs);
+  line-height:15px;
+}
+.priority svg {display:block;margin:9px auto;color:var(--border-border-color)}
+.grade-list {
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  padding-bottom:24px;
+}
+.grade-card {
+  position:relative;
+  box-sizing:border-box;
+  padding-inline:var(--offset-offset_m);
+  border-radius:var(--border-radius-border-radius_s);
+  box-shadow:0 0 var(--blur-shadow-blur_c) var(--color-shadow-color_c);
+}
+.grade-card h2,.grade-card p {margin:0}
+.grade-top {
+  height:86.5px;
+  background:var(--background-info_background-color);
+  color:var(--components-list-placeholder_text-color_list);
+  padding-top:7px;
+}
+.grade-top h2 {
+  font-size:var(--font-font-size-font-size_4xl);
+  font-weight:inherit;
+  line-height:24px;
+}
+.grade-top p {margin-top:10px;font-size:var(--font-font-size-font-size_xl);line-height:19px}
+.grade-top .btn,.grade-lock {position:absolute;right:var(--offset-offset_m)}
+.grade-top .btn {top:4.5px;width:163px}
+.grade-none {
+  height:95px;
+  background:var(--background-contrast_background-color);
+  padding-top:12px;
+}
+.grade-none h2 {
+  font-weight:var(--font-font-weight-bold);
+  font-size:var(--font-font-size-font-size_l);
+  line-height:18px;
+}
+.grade-lock {top:10px;color:var(--icon-unaccented_icon-color)}
+.grade-members {display:flex;align-items:end;gap:6px;margin-top:17px}
+.grade-avatars {display:flex;flex:none}
+.grade-avatars svg {
+  box-sizing:border-box;
+  width:32px;height:32px;
+  border:1px solid white;
+  border-radius:var(--size_image-border-radius-border-radius_m_image);
+  background:white;
+}
+.grade-avatars svg + svg {margin-left:-4px}
+.grade-names {
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  color:var(--text-text-color);
+  font-size:var(--font-font-size-font-size_m);
+  line-height:17px;
+}
+
+.grade-empty {
+  position:absolute;
+  top:227.25px;
+  left:50%;
+  transform:translateX(-50%);
+  width:600px;
+  text-align:center;
+  color:var(--components-list-placeholder_text-color_list);
+}
+.grade-empty img {display:block;margin:0 auto var(--offset-offset_m)}
+.grade-empty h2 {
+  width:472px;
+  margin:0 auto;
+  font-size:var(--font-font-size-font-size_5xl);
+  font-weight:var(--font-font-weight-regular);
+  line-height:29px;
+}
+.grade-empty p {
+  margin:0 auto;
+  width:472px;
+  font-size:var(--font-font-size-font-size_xl);
+  line-height:19px;
+}
+.grade-empty .btn {
+  display:flex;
+  width:177px;
+  margin:var(--offset-offset_2xl) auto 0;
+}
+
+/* Сверка длины строк Inter с фреймом 2690:34856 при масштабе 1:1. */
+.grade-top h2, .grade-empty h2 {letter-spacing:-.25px}
+.grade-top p, .grade-empty p, .grade-none h2 {letter-spacing:-.2px}
+.grade-names {letter-spacing:-.12px;padding-right:10px}

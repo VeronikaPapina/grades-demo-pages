@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: var(--background-unaccented_background-color);
+}
+#stage {
+  position: absolute;
+  inset: 0;
+  background: var(--background-background-color);
+  font-family: var(--font-font-family-default);
+}
+#errors {
+  position: fixed;
+  bottom: 0;
+  background: var(--background-background-color, white);
+  z-index: 10000;
+}

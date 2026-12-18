@@ -1,0 +1,38 @@
+/* Внешняя область _switchMaquette 2693:14842 */
+.grade-service{font:14px/17px Inter,sans-serif;justify-content:space-between}
+.grade-service .df-panel__top{padding-top:8px}
+.grade-service .df-devices{padding-left:6px;gap:2px}
+.grade-service .df-size{margin:8px 0 10px 12px;font:12px/16px Inter}
+.grade-service .df-card--scen{position:relative}
+.grade-service .point-toggle{position:absolute;right:12px;top:12px;display:flex;align-items:center;gap:6px;height:24px;cursor:pointer}
+.point-toggle .switch__caption{font:14px/17px Inter;color:var(--text-text-color);margin:0}
+.grade-service .grade-info{display:flex;flex-direction:column;gap:4px;padding:6px;box-sizing:border-box;border-radius:8px;background:#f2f2f2}
+.grade-info .service-state{height:23px;padding-left:30px;position:relative;color:#8991a9;white-space:pre}
+.service-state:before{content:'✓';position:absolute;left:8px;color:#333}
+.grade-info .service-summary,.grade-info .df-team{background:white;border-radius:8px;margin:0;padding:6px;box-sizing:border-box}
+.grade-info .service-summary{white-space:pre-line;font:12px/15px Inter}
+.grade-info .df-team{display:flex;gap:4px;font:14px/17px Inter}
+.grade-info .df-team__label{width:16px;flex:none;color:#8991a9}
+.grade-info .df-team__label:before{content:'✎'}
+.grade-info .df-team:last-child .df-team__label:before{content:'◎'}
+.grade-info .df-team__info{display:flex;flex-direction:column;gap:4px}
+.grade-info .df-team__link{color:#313e78;text-decoration:underline}
+#stage .grade-members{position:relative}
+#stage.dots :is(.grade-members,.sb-toolbar button,.grade-empty button,.grade-top button,.insert button)::after{
+ content:'';position:absolute;inset:2px 2px auto auto;box-sizing:border-box;width:6px;height:6px;
+ border:0;border-radius:50%;background:#66cccc;pointer-events:none;z-index:1
+}
+#stage :is(.sb-toolbar button,.grade-empty button){position:relative}
+
+.grade-service .df-panel__top{position:relative}
+.grade-service .df-size{position:absolute;top:34px;left:6px;margin:0}
+.grade-service .df-card--scen{position:absolute;top:62px;width:100%;margin:0;background:#f2f2f2}
+.grade-service .df-options{padding:6px;gap:0}
+.grade-service .df-radio{font:14px/17px Inter;letter-spacing:-.26px}
+.grade-service .df-device:not(.is-on){color:#8991a9}
+.grade-service .point-toggle{gap:6px;top:11px}
+.grade-service .grade-info{padding-bottom:6px}
+.grade-service .df-team__name,.grade-service .df-team__link{letter-spacing:-.26px}
+.grade-info .service-summary{letter-spacing:-.2px}
+
+.grade-info .df-team__info{gap:5px}

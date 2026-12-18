@@ -1,0 +1,24 @@
+@import "../tokens/index.css";
+@import "../assets/components/button/button.css";
+@import "../assets/components/input/input.css";
+@import "../assets/components/checkbox/checkbox.css";
+@import "../assets/components/tabs/tabs.css";
+@font-face{font-family:Inter;src:url(../assets/Inter.woff2);font-weight:100 900}
+@font-face{font-family:cbuc-icons;src:url(../assets/cbuc-icons.woff2)}
+@font-face{font-family:cbuc-icons24;src:url(../assets/cbuc-icons24.woff2)}
+.btn:focus-visible,.input__control:focus-visible,.tabs__item:focus-visible{outline:auto}
+
+.sdk-icon{display:inline-flex;align-items:center;justify-content:center;width:var(--glyph);height:var(--glyph);font:var(--glyph)/1 cbuc-icons;color:var(--icon-icon-color)}
+.sdk-counter{display:inline-block;font:var(--font-font-weight-regular) var(--font-font-size-font-size_l)/normal Inter;letter-spacing:-.0141em;color:var(--text-danger_text-color)}
+.sdk-tabs .tabs__item{gap:var(--offset-offset_xs);letter-spacing:-.0141em}
+.sdk-panel:not(:empty){padding:var(--offset-offset_m)}
+
+
+.sdk-icon{font-family:var(--icon-font-family-m_icon_font-family)}
+.sdk-icon[data-small]{font-family:cbuc-icons}
+.sdk-counter{line-height:18px}
+.btn--size-m .btn__caption{letter-spacing:normal}
+
+.btn--size-m .btn__caption,.sdk-tabs .tabs__caption{position:relative;bottom:1px}
+.sdk-icon:not([data-small]){box-sizing:border-box;padding-bottom:4px}
+
